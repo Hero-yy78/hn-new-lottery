@@ -56,9 +56,9 @@
           <td class="w-[150px]">{{ item.reference_id ?? '' }}</td>
           <td class="w-[150px]">{{ item.action }}</td>
           <td class="content-cell" :title="item.content">
-            <a-tooltip :title="item.content">
+            <!-- <a-tooltip :title="item.content">
               {{ item.content }}
-            </a-tooltip>
+            </a-tooltip> -->
           </td>
         </tr>
       </tbody>

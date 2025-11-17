@@ -12,7 +12,7 @@
       <div class="ws-bd-tool layui-form flex items-center">
         <label>下注金额：</label>
         <input class="ws-input ws-remote-num" type="text" name="CM" atuocomplete="off">
-        <a-upload
+        <!-- <a-upload
           :before-upload="handleBeforeUpload"
           :customRequest="handleCustomRequest"
           accept=".txt"
@@ -21,7 +21,7 @@
           <div class="bg-cp-orangered mx-[10px] mr-[250px] flex h-[27px] w-[80px] cursor-pointer items-center justify-center rounded-[5px] text-sm text-white">
             选择文件
           </div>
-        </a-upload>
+        </a-upload> -->
         <!-- <input class="ws-upload" type="file" style="margin-left: 10px;"> -->
         <a class="ws-btn ws-btn-yellow ws-submit mr-[10px]" href="javascript:;" style="margin-left: 10px;" @click="submit">提交</a>
         <a class="ws-btn ws-btn-green ws-reset" href="javascript:;" @click="reset">重置</a>
@@ -39,8 +39,8 @@
 
 <script setup lang="ts">
 import { ref, nextTick, onMounted, computed } from 'vue';
-import { UploadOutlined } from '@ant-design/icons-vue';
-import type { UploadProps } from 'ant-design-vue';
+// import { UploadOutlined } from '@ant-design/icons-vue';
+// import type { UploadProps } from 'ant-design-vue';
 import { lotteryQuickBet } from '@/api/lotteryApi';
 // import { message } from 'ant-design-vue';
 import { debounce } from 'lodash-es';
@@ -62,7 +62,7 @@ const props = defineProps({
 const { userInfo, isLogin } = storeToRefs(useUserStore());
 const { fetchUserInfo } = useUserStore();
 
-const fileList = ref<UploadProps['fileList']>([]);
+// const fileList = ref<UploadProps['fileList']>([]);
 const resultCode = ref('');
 const betCount = ref(0);
 const betAmount = ref(0);
@@ -95,7 +95,7 @@ const reset = () => {
   betCount.value = 0;
   betAmount.value = 0;
   betUnit.value = 1;
-  fileList.value = [];
+  // fileList.value = [];
   separator.value = '';
   // 清空文件输入
   if (fileInputRef.value) {

@@ -68,8 +68,8 @@ export default defineConfig({
     port: 5173,
     proxy: {
       "/api": {
-        // target: "http://doc.test9wrgames.com/",
-        target: "https://report.yongwang688.com/",
+        target: "https://cs.test9wrgames.com/",
+        // target: "https://report.yongwang688.com/",
         changeOrigin: true,
       },
     },
