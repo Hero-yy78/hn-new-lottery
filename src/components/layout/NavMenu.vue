@@ -1,7 +1,7 @@
 <template>
   <el-menu mode="horizontal" class="el-menu-top" @select="onSelect" :default-active="defaultActive">
     <template v-for="item in list" :key="item.id">
-      <li class="el-menu-item" :class="{ 'bg-[#EDF5FE]': current.name === item.name }" @click="selectGame(item)"
+      <li class="el-menu-item" :class="{ 'bg-[#EDF5FE]': current && current.name === item.name }" @click="selectGame(item)"
         :index="item.id || ''">{{
           item.name }}</li>
     </template>

@@ -1,6 +1,6 @@
 <template>
-  <div class="text-[#000]" :class="{ 'subtabs-no-active': !currentSubmenu }">
-    <el-tabs v-model="active" @tab-change="onTab">
+  <div :class="{ 'subtabs-no-active': !currentSubmenu }">
+    <el-tabs v-if="current" v-model="active" @tab-change="onTab">
       <el-tab-pane v-for="item in current.playTypes" :key="item.name" :label="item.title" :name="item.name" />
     </el-tabs>
   </div>
