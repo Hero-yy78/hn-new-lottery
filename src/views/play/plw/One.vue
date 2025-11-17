@@ -3,6 +3,6 @@
 </template>
 
 <script setup lang="ts">
-import Ball from './components/Ball.vue'
+import Ball from '../components/Ball.vue'
 
 </script>

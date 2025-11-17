@@ -10,7 +10,7 @@ const PlwPlayThree = () => import("../views/play/plw/Three.vue");
 const PlwPlayFour = () => import("../views/play/plw/Four.vue");
 const Play = () => import("../views/play/Index.vue");
 const PlwQuickSelect = () => import("../views/play/plw/QuickSelect.vue");
-const Plwuick = () => import("../views/play/plw/Quick.vue");
+const PlwQuick = () => import("../views/play/plw/Quick.vue");
 const PlwHand = () => import("../views/play/plw/Hand.vue");
 const PlwOdds = () => import("../views/play/plw/Odds.vue");
 const PlwLogs = () => import("../views/play/plw/Logs.vue");
@@ -77,15 +77,15 @@ export const routes: RouteItem[] = [
     isGame: true,
     component: Play,
     children: [
-      { path: "/play/one", title: "一字定", component: PlwPlayOne },
-      { path: "/play/two", title: "二字定", component: PlwPlayTwo },
-      { path: "/play/three", title: "三字定", component: PlwPlayThree },
-      { path: "/play/four", title: "四字定", component: PlwPlayFour },
-      { path: "/play/quickSelect", title: "快选", component: PlwQuickSelect },
-      { path: "/play/quick", title: "快速打单", component: PlwQuick },
-      { path: "/play/hand", title: "手打上传", component: PlwHand },
-      { path: "/play/odds", title: "赔率变动表", component: PlwOdds },
-      { path: "/play/logs", title: "快选日志", component: PlwLogs },
+      { path: "/play/plw/one", title: "一字定", component: PlwPlayOne },
+      { path: "/play/plw/two", title: "二字定", component: PlwPlayTwo },
+      { path: "/play/plw/three", title: "三字定", component: PlwPlayThree },
+      { path: "/play/plw/four", title: "四字定", component: PlwPlayFour },
+      { path: "/play/plw/quickSelect", title: "快选", component: PlwQuickSelect },
+      { path: "/play/plw/quick", title: "快速打单", component: PlwQuick },
+      { path: "/play/plw/hand", title: "手打上传", component: PlwHand },
+      { path: "/play/plw/odds", title: "赔率变动表", component: PlwOdds },
+      { path: "/play/plw/logs", title: "快选日志", component: PlwLogs },
     ],
   },
   {
@@ -94,15 +94,15 @@ export const routes: RouteItem[] = [
     component: Play,
     isGame: true,
     children: [
-      { path: "/play/one", title: "一字定", component: QxcPlayOne },
-      { path: "/play/two", title: "二字定", component: QxcPlayTwo },
-      { path: "/play/three", title: "三字定", component: QxcPlayThree },
-      { path: "/play/four", title: "四字定", component: QxcPlayFour },
-      { path: "/play/quickSelect", title: "快选", component: QxcQuickSelect },
-      { path: "/play/quick", title: "快速打单", component: QxcQuick },
-      { path: "/play/hand", title: "手打上传", component: QxcHand },
-      { path: "/play/odds", title: "赔率变动表", component: QxcOdds },
-      { path: "/play/logs", title: "快选日志", component: QxcLogs },
+      { path: "/play/qxc/one", title: "一字定", component: QxcPlayOne },
+      { path: "/play/qxc/two", title: "二字定", component: QxcPlayTwo },
+      { path: "/play/qxc/three", title: "三字定", component: QxcPlayThree },
+      { path: "/play/qxc/four", title: "四字定", component: QxcPlayFour },
+      { path: "/play/qxc/quickSelect", title: "快选", component: QxcQuickSelect },
+      { path: "/play/qxc/quick", title: "快速打单", component: QxcQuick },
+      { path: "/play/qxc/hand", title: "手打上传", component: QxcHand },
+      { path: "/play/qxc/odds", title: "赔率变动表", component: QxcOdds },
+      { path: "/play/qxc/logs", title: "快选日志", component: QxcLogs },
     ],
   },
   // {
@@ -138,18 +138,18 @@ export const routes: RouteItem[] = [
     component: Play,
     isGame: true,
     children: [
-      { path: "/play/one", title: "一字定", component: Jndpl3PlayOne },
-      { path: "/play/two", title: "二字定", component: Jndpl3PlayTwo },
-      { path: "/play/three", title: "三字定", component: Jndpl3PlayThree },
+      { path: "/play/jndpl3/one", title: "一字定", component: Jndpl3PlayOne },
+      { path: "/play/jndpl3/two", title: "二字定", component: Jndpl3PlayTwo },
+      { path: "/play/jndpl3/three", title: "三字定", component: Jndpl3PlayThree },
       {
-        path: "/play/quickSelect",
+        path: "/play/jndpl3/quickSelect",
         title: "快选",
         component: Jndpl3QuickSelect,
       },
-      { path: "/play/quick", title: "快速打单", component: Jndpl3Quick },
-      { path: "/play/hand", title: "手打上传", component: Jndpl3Hand },
-      { path: "/play/odds", title: "赔率变动表", component: Jndpl3Odds },
-      { path: "/play/logs", title: "快选日志", component: Jndpl3Logs },
+      { path: "/play/jndpl3/quick", title: "快速打单", component: Jndpl3Quick },
+      { path: "/play/jndpl3/hand", title: "手打上传", component: Jndpl3Hand },
+      { path: "/play/jndpl3/odds", title: "赔率变动表", component: Jndpl3Odds },
+      { path: "/play/jndpl3/logs", title: "快选日志", component: Jndpl3Logs },
     ],
   },
 ];

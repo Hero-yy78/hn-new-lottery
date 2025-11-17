@@ -64,7 +64,7 @@ const handleLogin = async () => {
     const { code, msg } = await useUserStore().fetchUserInfo(form.username, form.password)
     if (code === 0) {
       emit('login-success')
-      router.replace('/play/one')
+      router.replace('/play/plw/one')
     } else {
       ElMessage.error(msg || '登录失败')
     }

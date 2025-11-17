@@ -295,10 +295,10 @@
 import { defineComponent, getCurrentInstance, computed, ref, onUnmounted, watch } from 'vue';
 import { useStore } from 'vuex';
 import { Qt } from '@/utils/filter.js';
-import Info from './components/Info.vue';
-import PermutationFiveService from './service/permutationFive.service';
-import PermutationService from './service/permutation.service';
-import LotteryService from './service/lottery.service';
+import Info from '../components/Info.vue';
+import PermutationFiveService from '../service/permutationFive.service';
+import PermutationService from '../service/permutation.service';
+import LotteryService from '../service/lottery.service';
 import useUserStore from '@/stores/userStore';
 import { debounce } from 'lodash-es';
 import { lotteryQuickBet } from '@/api/lotteryApi';
