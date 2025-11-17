@@ -1,0 +1,1 @@
+<template>赔率变动表</template>
